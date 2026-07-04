@@ -1,0 +1,18 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+
+# Data archives (the extracted CSV is committed for reproducibility)
+data/raw/*.zip
+data/raw/day.csv
+data/raw/Readme.txt
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
